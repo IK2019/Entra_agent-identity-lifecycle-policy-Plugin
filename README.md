@@ -1,10 +1,10 @@
-# Blank App
+# Entra Agent Identity Lifecycle Policy Plugin
 
-This is a blank Microsoft 365 app project created with Microsoft 365 Agents Toolkit.
+A Plugin structure to download along with built package to upload in M365 Tools Plugin area. 
 
 ## Get Started
 
-This project contains the minimal structure for a Microsoft 365 app:
+This project contains the minimal structure for a Microsoft 365 plugin:
 
 | File/Folder | Contents |
 | - | - |
@@ -14,19 +14,12 @@ This project contains the minimal structure for a Microsoft 365 app:
 | `m365agents.yml` | Main project file — defines lifecycle tasks like provision and publish. |
 | `m365agents.local.yml` | Overrides for local development. |
 
-## Build Your App
 
-This blank project is a starting point. Add capabilities by editing `manifest.json`:
+## Download plugin package and Upload to M365 admin centet
 
-- **Add a Bot** — define a `bots` section in the manifest
-- **Add a Tab** — define a `staticTabs` or `configurableTabs` section
-- **Add a Message Extension** — define a `composeExtensions` section
-- **Add a Declarative Agent** — define a `copilotAgents.declarativeAgents` section
-
-## Provision and Preview
-
-1. Press `F5` or run `Provision` from the command palette to register your app
-2. Launch `Preview in Copilot (Edge)` or `Preview in Copilot (Chrome)` to open your app in Microsoft 365 Copilot
+1. Download the entire project for plugin's local copy
+2. Download appPackage.local.zip from Entra_agent-identity-lifecycle-policy-Plugin/blob/master/appPackage/build direcory and Upload to M365 admin center
+3. Launch `Preview in Copilot (Edge)` or `Preview in Copilot (Chrome)` to open your app in Microsoft 365 Copilot
 
 ## Learn More
 
