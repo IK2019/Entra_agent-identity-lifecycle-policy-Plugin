@@ -1,0 +1,35 @@
+{
+    "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.31/MicrosoftTeams.schema.json",
+    "manifestVersion": "1.31",
+    "version": "2.0.0",
+    "id": "08ce713a-83f9-44b9-8876-efcf1e9707c3",
+    "developer": {
+        "name": "Isha Kapoor",
+        "websiteUrl": "https://www.example.com",
+        "privacyUrl": "https://www.example.com/privacy",
+        "termsOfUseUrl": "https://www.example.com/termofuse"
+    },
+    "name": {
+        "short": "Entra_agent-identity-lifelocal",
+        "full": "Full name for Entra_agent-identity-lifecycle-policy"
+    },
+    "description": {
+        "short": "Short description for Entra_agent-identity-lifecycle-policy",
+        "full": "Full description for Entra_agent-identity-lifecycle-policy"
+    },
+    "icons": {
+        "outline": "outline.png",
+        "color": "color.png"
+    },
+    "accentColor": "#FFFFFF",
+    "permissions": [
+        "identity",
+        "messageTeamMembers"
+    ],
+    "validDomains": [],
+    "agentSkills": [
+        {
+            "folder": "skills/agent-identity-lifecycle-policy-skill-md"
+        }
+    ]
+}
